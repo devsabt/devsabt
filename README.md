@@ -1,78 +1,18 @@
-# Dev Sabt
+# Dev Sabt ![GitHub followers](https://img.shields.io/github/followers/devsabt?style=flat&labelColor=B9BCFF&color=white) ![GitHub watchers](https://img.shields.io/github/watchers/devsabt/devsabt?style=flat&labelColor=B9BCFF&color=white) ![GitHub User's stars](https://img.shields.io/github/stars/devsabt?style=flat&labelColor=B9BCFF&color=white)
 
-\<p align="left">
-&#x20; \<img src="[https://img.shields.io/github/followers/devsabt?style=flat&logo=github&logoColor=white&label=Followers&labelColor=181717&color=B9BCFF](https://img.shields.io/github/followers/devsabt?style=flat\&logo=github\&logoColor=white\&label=Followers\&labelColor=181717\&color=B9BCFF)" />
-&#x20; \<img src="[https://img.shields.io/github/stars/devsabt?style=flat&logo=github&logoColor=white&label=Stars&labelColor=181717&color=B9BCFF](https://img.shields.io/github/stars/devsabt?style=flat\&logo=github\&logoColor=white\&label=Stars\&labelColor=181717\&color=B9BCFF)" />
-&#x20; \<img src="[https://img.shields.io/github/watchers/devsabt/devsabt?style=flat&logo=github&logoColor=white&label=Profile%20Repo%20Watchers&labelColor=181717&color=B9BCFF](https://img.shields.io/github/watchers/devsabt/devsabt?style=flat\&logo=github\&logoColor=white\&label=Profile%20Repo%20Watchers\&labelColor=181717\&color=B9BCFF)" />
-\</p>
+[![buymeacoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-%E2%9D%A4-%237b3fe4.svg?&logo=buymeacoffee&logoColor=white&labelColor=181717&style=flat-square)](https://github.com/sponsors/devsabt) [![sponsors](https://img.shields.io/badge/Sponsor-%E2%9D%A4-%23db61a2.svg?&logo=github&logoColor=white&labelColor=181717&style=flat-square)](https://github.com/sponsors/devsabt)
 
-\<p align="left">
-&#x20; \<a href="[https://github.com/sponsors/devsabt](https://github.com/sponsors/devsabt)">
-&#x20;   \<img src="[https://img.shields.io/badge/Sponsor-❤-B9BCFF?style=flat-square&logo=github&logoColor=181717](https://img.shields.io/badge/Sponsor-❤-B9BCFF?style=flat-square\&logo=github\&logoColor=181717)" />
-&#x20; \</a>
-\</p>
+<!-- markdownlint-disable MD033 -->
+<!-- <a href="https://app.daily.dev/devsabt">
+  <img src="https://api.daily.dev/devcards/v2/UXKupCzuZfh3rwcewD8SK.png?type=default&r=c16" style="min-width: 200px; max-width: 250px; width: 30%" alt="Dev Sabt's Dev Card" align="right"/>
+</a> -->
+<!-- markdownlint-enable MD033 -->
 
-\<p align="left">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=23&duration=3000&pause=1000&color=B9BCFF&vCenter=true&width=650&lines=Founder+%40+Cartian;Cybersecurity+Expert;Full-Stack+Software+Developer;Building+Secure+%26+Scalable+Systems](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=23\&duration=3000\&pause=1000\&color=B9BCFF\&vCenter=true\&width=650\&lines=Founder+%40+Cartian;Cybersecurity+Expert;Full-Stack+Software+Developer;Building+Secure+%26+Scalable+Systems)" />
-\</p>
-
----
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=900&pause=2000&color=B9BCFF&background=FFFFFF00&multiline=true&width=435&height=110&lines=Founder+at+Cartian;Cyber+Security+Expert;Full-Stack+Developer)](https://git.io/typing-svg)
 
 ### About Me
+From the moment I wrote my first line of code, technology has been more than a career. it has been a canvas for creation, a toolkit for problem-solving, and a shield for protection. With over 16 years of experience in software development and cybersecurity, I am the founder of Cartian, where innovation and security are not just priorities. they are the core of every project.
 
-I'm **Dev Sabt**, a software developer, cybersecurity specialist, and entrepreneur with over **16 years of experience** in building technology-driven solutions.
+Throughout my journey, I’ve architected complex systems, led cross-functional teams, and delivered solutions that are secure, user-centric, and scalable. I thrive at the intersection of creativity and technology, constantly exploring ways to make businesses and lives smarter, safer, and more efficient.
 
-As the founder of **Cartian**, I focus on transforming complex ideas into secure, scalable, and impactful digital products.
-
-My work sits at the intersection of software engineering, cybersecurity, and innovation. I enjoy architecting sophisticated systems, solving challenging technical problems, and building products that make a meaningful difference.
-
-I believe great technology should not only work exceptionally well — it should also be secure, reliable, and built to last.
-
-### Areas of Expertise
-
-- **Cybersecurity** — Security architecture, vulnerability assessment, and secure system design.
-- **Software Engineering** — Designing and developing scalable applications and complex software systems.
-- **Full-Stack Development** — Building modern applications across frontend and backend technologies.
-- **System Architecture** — Designing reliable, maintainable, and high-performance solutions.
-- **Technology Leadership** — Turning ideas into products and leading engineering initiatives.
-
-### Technology & Tools
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,typescript,javascript,nodejs,react,nextjs,threejs,electron,rust,php,laravel,postgres,mysql,sqlite,redis,docker,linux,git,github,cloudflare,vscode&perline=7](https://skillicons.dev/icons?i=python,typescript,javascript,nodejs,react,nextjs,threejs,electron,rust,php,laravel,postgres,mysql,sqlite,redis,docker,linux,git,github,cloudflare,vscode\&perline=7)" />
-\</p>
-
-### What I'm Working On
-
-- Building innovative software products at Cartian.
-- Exploring advanced cybersecurity techniques and secure architecture.
-- Developing scalable web applications and modern digital platforms.
-- Exploring the intersection of automation, AI, and software engineering.
-
-### GitHub Statistics
-
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=devsabt&show_icons=true&hide_border=true&title_color=B9BCFF&icon_color=B9BCFF&text_color=C9D1D9&bg_color=0D1117&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=devsabt\&show_icons=true\&hide_border=true\&title_color=B9BCFF\&icon_color=B9BCFF\&text_color=C9D1D9\&bg_color=0D1117\&include_all_commits=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=devsabt&layout=compact&hide_border=true&title_color=B9BCFF&text_color=C9D1D9&bg_color=0D1117](https://github-readme-stats.vercel.app/api/top-langs/?username=devsabt\&layout=compact\&hide_border=true\&title_color=B9BCFF\&text_color=C9D1D9\&bg_color=0D1117)" /> \</p>
-
-\<p align="center">   \<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=devsabt&hide_border=true&background=0D1117&ring=B9BCFF&fire=B9BCFF&currStreakLabel=B9BCFF&sideLabels=C9D1D9&dates=8B949E](https://github-readme-streak-stats.herokuapp.com/?user=devsabt\&hide_border=true\&background=0D1117\&ring=B9BCFF\&fire=B9BCFF\&currStreakLabel=B9BCFF\&sideLabels=C9D1D9\&dates=8B949E)" /> \</p>
-
----
-
-### Let's Connect
-
-I'm always interested in meaningful conversations, challenging ideas, and opportunities to build something exceptional.
-
-\<p align="left">
-&#x20; \<a href="[https://github.com/devsabt](https://github.com/devsabt)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/devsabt/](https://www.linkedin.com/in/devsabt/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/sponsors/devsabt](https://github.com/sponsors/devsabt)">
-&#x20;   \<img src="[https://img.shields.io/badge/Sponsor-B9BCFF?style=for-the-badge&logo=githubsponsors&logoColor=181717](https://img.shields.io/badge/Sponsor-B9BCFF?style=for-the-badge\&logo=githubsponsors\&logoColor=181717)" />
-&#x20; \</a>
-\</p>
-
-\<p align="center">
-&#x20; \<sub>Building technology. Engineering trust. Securing the future.\</sub>
-\</p>
+For me, security is not merely a skill. it’s a mission. A mission to safeguard data, build trust, and create tangible value for organizations and the people they serve.
