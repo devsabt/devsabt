@@ -1,5 +1,8 @@
-#### Dev-ing all day ☾
+#### Researching, building & breaking things ☾
 
-1. I use daily: `.ts(x)`, `.js(x)`, `.py`, `.html`, `.css`, `.sql`, `.md` and whatever I land on
-2. Always learning new things and refining my development skills
-3. Open source enthusiast, Linux user(btw), and Web dev *normie*
+- ⚙️ Software engineering since 2010
+- 🔐 Focused on cybersecurity & AI research
+- 🧠 Exploring intelligent systems and emerging technologies
+- 🚀 Building and maintaining open-source projects
+- ✍️ Writing technical papers and books
+- 🐧 Linux enthusiast and open-source advocate
