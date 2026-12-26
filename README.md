@@ -1,8 +1,8 @@
-#### Researching, engineering & building ⌘
+#### Researching · Engineering · Building
 
-- ⌨️ Software engineering since 2010
-- ⛨ Cybersecurity & AI research
-- 🧠 Intelligent systems & emerging technologies
-- ⚙️ Building and maintaining open-source projects
-- ✍🏻 Scientific papers & technical books
-- 󰌽 Linux enthusiast
+- `2010 — Present` Software engineering
+- `Focus` Cybersecurity & AI research
+- `Research` Intelligent systems & emerging technologies
+- `Open Source` Building and maintaining projects
+- `Writing` Scientific papers & technical books
+- `Environment` Linux
